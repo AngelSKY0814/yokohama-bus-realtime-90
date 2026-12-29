@@ -1,13 +1,458 @@
 {
-  "updated": "2026-12-21 08:07:13",
+  "updated": "2026-12-29 11:19:39",
   "routes": [
-    {
-      "courseId": "0001601486",
-      "route": "36系統",
-      "destination": "西菅田団地経由 緑車庫前行",
+{
+      "courseId": "0001600580",
+      "route": "90系統 市営バス",
+      "destination": "青葉台駅行",
       "direction": "up",
-      "stopCount": 0,
-      "stops": []
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514661,
+          "longitude": 139.540185
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516802,
+          "longitude": 139.54143
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520683,
+          "longitude": 139.537121
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522089,
+          "longitude": 139.534706
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526451,
+          "longitude": 139.530781
+        },
+        {
+          "name": "宮前",
+          "latitude": 35.527682,
+          "longitude": 139.525636
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529121,
+          "longitude": 139.522067
+        },
+        {
+          "name": "青葉台営業所前",
+          "latitude": 35.531762,
+          "longitude": 139.517242
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534332,
+          "longitude": 139.517397
+        },
+        {
+          "name": "つつじが丘（青葉区）",
+          "latitude": 35.537013,
+          "longitude": 139.517149
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541304,
+          "longitude": 139.516366
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543635,
+          "longitude": 139.516922
+        }
+      ]
     }
+
+    {
+      "courseId": "0001600269",
+      "route": "90系統 市営バス",
+      "destination": "青葉台駅行",
+      "direction": "up",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514661,
+          "longitude": 139.540185
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516802,
+          "longitude": 139.54143
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520683,
+          "longitude": 139.537121
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522089,
+          "longitude": 139.534706
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526451,
+          "longitude": 139.530781
+        },
+        {
+          "name": "宮前",
+          "latitude": 35.527682,
+          "longitude": 139.525636
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529121,
+          "longitude": 139.522067
+        },
+        {
+          "name": "青葉台営業所前",
+          "latitude": 35.531762,
+          "longitude": 139.517242
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534332,
+          "longitude": 139.517397
+        },
+        {
+          "name": "つつじが丘（青葉区）",
+          "latitude": 35.537013,
+          "longitude": 139.517149
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541304,
+          "longitude": 139.516366
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543635,
+          "longitude": 139.516922
+        }
+      ]
+    }
+    
+    {
+      "courseId": "0004600357",
+      "route": "青90系統 東急バス",
+      "destination": "青葉台駅行",
+      "direction": "up",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514707,
+          "longitude": 139.54013
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516803,
+          "longitude": 139.541393
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520697,
+          "longitude": 139.537076
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522767,
+          "longitude": 139.534318
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526443,
+          "longitude": 139.530774
+        },
+        {
+          "name": "宮前（緑区）",
+          "latitude": 35.527673,
+          "longitude": 139.525621
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529166,
+          "longitude": 139.521969
+        },
+        {
+          "name": "青葉台営業所",
+          "latitude": 35.531791,
+          "longitude": 139.51725
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534339,
+          "longitude": 139.5174
+        },
+        {
+          "name": "つつじが丘",
+          "latitude": 35.537121,
+          "longitude": 139.51713
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541333,
+          "longitude": 139.516403
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543633,
+          "longitude": 139.516926
+        }
+      ]
+    }
+
+     {
+      "courseId": "0001600580",
+      "route": "90系統 市営バス",
+      "destination": "中山駅北口行",
+      "direction": "nakayama",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514661,
+          "longitude": 139.540185
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516802,
+          "longitude": 139.54143
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520683,
+          "longitude": 139.537121
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522089,
+          "longitude": 139.534706
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526451,
+          "longitude": 139.530781
+        },
+        {
+          "name": "宮前",
+          "latitude": 35.527682,
+          "longitude": 139.525636
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529121,
+          "longitude": 139.522067
+        },
+        {
+          "name": "青葉台営業所前",
+          "latitude": 35.531762,
+          "longitude": 139.517242
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534332,
+          "longitude": 139.517397
+        },
+        {
+          "name": "つつじが丘（青葉区）",
+          "latitude": 35.537013,
+          "longitude": 139.517149
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541304,
+          "longitude": 139.516366
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543635,
+          "longitude": 139.516922
+        }
+      ]
+    }
+
+     {
+      "courseId": "0001600359",
+      "route": "90系統 市営バス",
+      "destination": "中山駅北口行",
+      "direction": "nakayama",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514661,
+          "longitude": 139.540185
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516802,
+          "longitude": 139.54143
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520683,
+          "longitude": 139.537121
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522089,
+          "longitude": 139.534706
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526451,
+          "longitude": 139.530781
+        },
+        {
+          "name": "宮前",
+          "latitude": 35.527682,
+          "longitude": 139.525636
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529121,
+          "longitude": 139.522067
+        },
+        {
+          "name": "青葉台営業所前",
+          "latitude": 35.531762,
+          "longitude": 139.517242
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534332,
+          "longitude": 139.517397
+        },
+        {
+          "name": "つつじが丘（青葉区）",
+          "latitude": 35.537013,
+          "longitude": 139.517149
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541304,
+          "longitude": 139.516366
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543635,
+          "longitude": 139.516922
+        }
+      ]
+    }
+    
+{
+      "courseId": "0004600357",
+      "route": "青90系統 東急バス",
+      "destination": "中山駅北口行",
+      "direction": "nakayama",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "中山駅北口",
+          "latitude": 35.514707,
+          "longitude": 139.54013
+        },
+        {
+          "name": "中山大橋",
+          "latitude": 35.516803,
+          "longitude": 139.541393
+        },
+        {
+          "name": "青砥",
+          "latitude": 35.518256,
+          "longitude": 139.541479
+        },
+        {
+          "name": "小山町",
+          "latitude": 35.520697,
+          "longitude": 139.537076
+        },
+        {
+          "name": "山下小学校前",
+          "latitude": 35.522767,
+          "longitude": 139.534318
+        },
+        {
+          "name": "山谷みどり台",
+          "latitude": 35.526443,
+          "longitude": 139.530774
+        },
+        {
+          "name": "宮前（緑区）",
+          "latitude": 35.527673,
+          "longitude": 139.525621
+        },
+        {
+          "name": "さつきが丘",
+          "latitude": 35.529166,
+          "longitude": 139.521969
+        },
+        {
+          "name": "青葉台営業所",
+          "latitude": 35.531791,
+          "longitude": 139.51725
+        },
+        {
+          "name": "しらとり台",
+          "latitude": 35.534339,
+          "longitude": 139.5174
+        },
+        {
+          "name": "つつじが丘",
+          "latitude": 35.537121,
+          "longitude": 139.51713
+        },
+        {
+          "name": "えのき橋",
+          "latitude": 35.541333,
+          "longitude": 139.516403
+        },
+        {
+          "name": "青葉台駅",
+          "latitude": 35.543633,
+          "longitude": 139.516926
+        }
+      ]
+    }
+
+
+
+    
   ]
 }
